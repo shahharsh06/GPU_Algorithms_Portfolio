@@ -1,0 +1,29 @@
+# GPU Algorithms Portfolio - System Requirements
+# This file documents the software requirements for running the algorithms
+
+# CUDA Requirements (for Cholesky Factorization)
+# - NVIDIA GPU with CUDA Compute Capability 7.0 or higher
+# - CUDA Toolkit 11.0 or later
+# - NVIDIA Driver compatible with CUDA version
+
+# Compiler Requirements
+# - GCC 7.0 or later (for OpenMP support)
+# - Intel C++ Compiler (optional, for better optimization)
+
+# System Requirements
+# - Linux/Unix environment (recommended for HPC clusters)
+# - Windows with WSL2 (alternative)
+# - macOS with Xcode Command Line Tools
+
+# HPC Cluster Requirements (optional)
+# - SLURM workload manager
+# - Access to GPU nodes
+# - Appropriate job scheduling permissions
+
+# Memory Requirements
+# - Minimum 8GB RAM for matrix sizes up to 2048x2048
+# - 16GB+ RAM recommended for larger matrices (4096x4096)
+# - GPU memory: 4GB+ for CUDA implementations
+
+# Note: This is a C++/CUDA project and doesn't require Python packages
+# The requirements.txt is included for documentation purposes
