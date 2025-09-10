@@ -87,24 +87,24 @@ jobs:
       run: |
         echo "Checking documentation files..."
         if [ -f "README.md" ]; then
-          echo "✓ README.md exists"
+          echo "README.md exists"
         else
-          echo "✗ README.md missing"
+          echo "README.md missing"
           exit 1
         fi
         
         if [ -f "requirements.txt" ]; then
-          echo "✓ requirements.txt exists"
+          echo "requirements.txt exists"
         else
-          echo "✗ requirements.txt missing"
+          echo "requirements.txt missing"
           exit 1
         fi
         
         if [ -d "docs" ]; then
-          echo "✓ docs directory exists"
+          echo "docs directory exists"
           ls -la docs/
         else
-          echo "✗ docs directory missing"
+          echo "docs directory missing"
           exit 1
         fi
         
@@ -114,9 +114,9 @@ jobs:
         required_dirs=("src" "scripts" "docs" "results")
         for dir in "${required_dirs[@]}"; do
           if [ -d "$dir" ]; then
-            echo "✓ $dir directory exists"
+            echo "$dir directory exists"
           else
-            echo "✗ $dir directory missing"
+            echo "$dir directory missing"
             exit 1
           fi
         done
@@ -124,9 +124,9 @@ jobs:
         required_files=("Makefile" "setup.sh" ".gitignore")
         for file in "${required_files[@]}"; do
           if [ -f "$file" ]; then
-            echo "✓ $file exists"
+            echo "$file exists"
           else
-            echo "✗ $file missing"
+            echo "$file missing"
             exit 1
           fi
         done

@@ -10,8 +10,8 @@ This guide will help you create and set up your GPU Algorithms Portfolio reposit
    - **Repository name**: `GPU_Algorithms_Portfolio`
    - **Description**: `High-performance GPU algorithms portfolio featuring CUDA Cholesky factorization and OpenMP Strassen matrix multiplication`
    - **Visibility**: Choose Public (recommended for portfolio) or Private
-   - **Initialize repository**: ❌ **DO NOT** check "Add a README file" (we already have one)
-   - **Add .gitignore**: ❌ **DO NOT** add .gitignore (we already have one)
+   - **Initialize repository**: **DO NOT** check "Add a README file" (we already have one)
+   - **Add .gitignore**: **DO NOT** add .gitignore (we already have one)
    - **Choose a license**: Optional, but recommended for open source projects
 
 4. **Click "Create repository"**
@@ -143,13 +143,13 @@ git push -u origin develop
 ## Repository Features
 
 Your repository now includes:
-- ✅ **Professional structure** with organized directories
-- ✅ **Comprehensive documentation** with detailed README
-- ✅ **Build system** with Makefile for easy compilation
-- ✅ **CI/CD pipeline** with GitHub Actions
-- ✅ **Code quality checks** and static analysis
-- ✅ **Performance testing** and benchmarking
-- ✅ **HPC support** with SLURM job scripts
-- ✅ **Cross-platform compatibility** (Linux, Windows, macOS)
+- **Professional structure** with organized directories
+- **Comprehensive documentation** with detailed README
+- **Build system** with Makefile for easy compilation
+- **CI/CD pipeline** with GitHub Actions
+- **Code quality checks** and static analysis
+- **Performance testing** and benchmarking
+- **HPC support** with SLURM job scripts
+- **Cross-platform compatibility** (Linux, Windows, macOS)
 
 Your GPU Algorithms Portfolio is now ready to showcase your parallel computing and GPU programming skills!

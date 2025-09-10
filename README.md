@@ -2,14 +2,14 @@
 
 A comprehensive collection of high-performance GPU algorithms implemented in CUDA and OpenMP, focusing on matrix operations and parallel computing techniques.
 
-## 🚀 Project Overview
+## Project Overview
 
 This portfolio showcases advanced GPU programming techniques through two main algorithms:
 
 1. **Cholesky Factorization** - GPU-accelerated matrix decomposition using CUDA
 2. **Strassen Matrix Multiplication** - Parallel matrix multiplication using OpenMP
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 GPU_Algorithms_Portfolio/
@@ -28,7 +28,7 @@ GPU_Algorithms_Portfolio/
 └── README.md
 ```
 
-## 🛠️ Prerequisites
+## Prerequisites
 
 ### For Cholesky Factorization (CUDA)
 - NVIDIA GPU with CUDA support
@@ -41,7 +41,7 @@ GPU_Algorithms_Portfolio/
 - Intel compiler (optional, for better optimization)
 - SLURM workload manager (for HPC cluster execution)
 
-## 🏗️ Building and Compilation
+## Building and Compilation
 
 ### Cholesky Factorization
 ```bash
@@ -61,7 +61,7 @@ g++ -O3 -fopenmp strassen_omp.cpp -o strassen_omp.exe
 ./strassen_omp.exe 10 4    # log2(matrix_size) log2(leaf_size)
 ```
 
-## 🚀 Running on HPC Clusters
+## Running on HPC Clusters
 
 ### Cholesky Factorization
 ```bash
@@ -75,7 +75,7 @@ sbatch scripts/cholesky_gpu_job.sh
 sbatch scripts/strassen_batch_job.sh
 ```
 
-## 📊 Performance Features
+## Performance Features
 
 ### Cholesky Factorization
 - **Sequential vs Parallel Comparison**: Compares single-threaded and multi-threaded GPU implementations
@@ -89,7 +89,7 @@ sbatch scripts/strassen_batch_job.sh
 - **Leaf Size Optimization**: Tests different leaf matrix sizes for optimal performance
 - **Memory Efficiency**: Optimized memory management with contiguous data storage
 
-## 🔬 Algorithm Details
+## Algorithm Details
 
 ### Cholesky Factorization
 The Cholesky factorization decomposes a symmetric positive-definite matrix A into A = R^T * R, where R is an upper triangular matrix. The GPU implementation includes:
@@ -107,14 +107,14 @@ Strassen's algorithm reduces the complexity of matrix multiplication from O(n³)
 - **Task Parallelism**: OpenMP tasks for parallel recursive calls
 - **Memory Optimization**: Efficient submatrix extraction and assembly
 
-## 📈 Performance Results
+## Performance Results
 
 Detailed performance analysis and results are available in the PDF reports in the `docs/` directory:
 
 - **Cholesky Factorization Report**: GPU performance analysis, scaling behavior, and optimization results
 - **Strassen Multiplication Report**: OpenMP parallelization results and leaf size optimization
 
-## 🧪 Testing and Validation
+## Testing and Validation
 
 Both implementations include comprehensive testing:
 
@@ -122,7 +122,7 @@ Both implementations include comprehensive testing:
 - **Performance Benchmarking**: Multiple test configurations for thorough analysis
 - **Error Tolerance**: Numerical precision validation with configurable tolerances
 
-## 📝 Usage Examples
+## Usage Examples
 
 ### Quick Start - Cholesky Factorization
 ```bash
@@ -145,7 +145,7 @@ g++ -O3 -fopenmp strassen_omp.cpp -o strassen_omp.exe
 ./strassen_omp.exe 10 4
 ```
 
-## 🤝 Contributing
+## Contributing
 
 This is a portfolio project showcasing GPU programming techniques. Feel free to:
 
@@ -154,11 +154,11 @@ This is a portfolio project showcasing GPU programming techniques. Feel free to:
 - Propose additional algorithms
 - Improve documentation
 
-## 📄 License
+## License
 
 This project is for educational and portfolio purposes. Please cite appropriately if used in academic or research contexts.
 
-## 🔗 Related Resources
+## Related Resources
 
 - [CUDA Programming Guide](https://docs.nvidia.com/cuda/cuda-c-programming-guide/)
 - [OpenMP Documentation](https://www.openmp.org/resources/)
